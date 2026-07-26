@@ -1,6 +1,6 @@
 hey i am ingesting real-time data
 here it is the iot data we are working with.
-
+no i did not fixed these
 
 
 hmmm everything is fine right.
