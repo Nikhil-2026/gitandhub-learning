@@ -5,5 +5,11 @@ and also i am the god ha ha and also kalli.
 
 yes these is the project which i was supposw to do
 
+<<<<<<< Updated upstream
 yes i am in the nikhil format yyy
+=======
+yes i am in the nikhil format yyy 
+nikhil g ravana
+shivaji maharaj ki jai ohhh 
+>>>>>>> Stashed changes
 
